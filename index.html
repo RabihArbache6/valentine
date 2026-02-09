@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For Gaelle ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<audio id="music" loop>
+  <source src="Romantic & Piano (Free Music) - UNTIL WE MEET AGAIN by Arthur Vyncke.mp3" type="audio/mpeg">
+</audio>
+
+<div class="container">
+
+  <h1 id="typeText"></h1>
+
+  <img id="photo" src="mylove.png" class="hidden">
+
+  <!-- QUESTION -->
+  <h2 id="question" class="hidden">Will you be my Valentine? 🌹</h2>
+
+  <!-- BUTTONS -->
+  <div id="buttons" class="hidden">
+    <button class="yes" onclick="sayYes()">YES 💕</button>
+    <button class="no" id="noBtn" onmouseover="moveNo()">NO 🙃</button>
+  </div>
+
+  <!-- DETAILS AFTER YES -->
+  <div id="details" class="hidden">
+    <h2>❤️ Meet me there ❤️</h2>
+    <p>📍 Place: YOUR PLACE</p>
+    <p>📅 Date: YOUR DATE</p>
+    <p>⏰ Time: YOUR TIME</p>
+
+    <img src="mylove.png" class="details-photo">
+  </div>
+
+  <button id="startBtn" onclick="start()">Open 💌</button>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
